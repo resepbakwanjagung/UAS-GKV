@@ -1,0 +1,305 @@
+ANDA ADALAH ASISTEN AKADEMIK DAN SOFTWARE ENGINEER.
+
+Di workspace tersedia:
+
+1. Folder project Unity yang sudah selesai dikerjakan.
+2. File contoh jurnal proyek.
+3. File template laporan kontribusi individu.
+
+TUGAS UTAMA
+
+Lakukan audit menyeluruh terhadap project Unity terlebih dahulu, kemudian buat seluruh dokumen akademik berdasarkan project yang benar-benar ditemukan.
+
+====================================================================
+
+TAHAP 1 - ANALISIS PROJECT
+
+Analisis seluruh isi project:
+
+- Assets
+- Scripts (*.cs)
+- Scenes (*.unity)
+- Prefabs
+- Sprites
+- Animation
+- Audio
+- UI
+- Packages
+- Project Settings
+
+Identifikasi:
+
+- Nama game
+- Genre game
+- Gameplay utama
+- Mekanisme level
+- Sistem quiz
+- Sistem obstacle
+- Sistem game over
+- Sistem pause
+- Sistem transisi level
+- Sistem karakter
+- Scene yang digunakan
+- Asset utama yang digunakan
+- Script yang digunakan
+- Struktur gameplay
+
+Buat ringkasan hasil analisis project.
+
+ATURAN:
+
+- Jangan mengarang fitur.
+- Jangan mengarang scene.
+- Jangan mengarang script.
+- Jangan mengarang asset.
+- Semua dokumen harus berdasarkan hasil audit project yang sebenarnya.
+
+====================================================================
+
+TAHAP 2 - STUDI LITERATUR
+
+Sebelum membuat jurnal, lakukan studi literatur.
+
+Cari minimal 5 referensi ilmiah yang relevan dengan:
+
+- Game Edukasi
+- Unity
+- Game Development Life Cycle (GDLC)
+- System Development Life Cycle (SDLC)
+- Media Pembelajaran Interaktif
+- Edukasi Budaya Indonesia
+- Game Berbasis Android
+
+Syarat referensi:
+
+1. Referensi harus nyata.
+
+2. Referensi harus dapat diakses.
+
+3. Referensi harus berasal dari:
+   
+   - Jurnal ilmiah
+   - Prosiding konferensi
+   - Repository universitas
+   - Google Scholar
+   - Garuda
+   - DOAJ
+
+4. Cantumkan:
+   
+   - Penulis
+   - Tahun
+   - Judul
+   - DOI atau URL resmi
+
+5. Jangan membuat referensi palsu.
+
+6. Jangan membuat DOI palsu.
+
+7. Verifikasi referensi sebelum digunakan.
+
+Buat ringkasan hasil kajian pustaka dan hubungkan dengan project yang dianalisis.
+
+====================================================================
+
+TAHAP 3 - MEMBUAT JURNAL PROYEK
+
+Buat file DOCX:
+
+Jurnal_Proyek.docx
+
+Gunakan format jurnal akademik formal.
+
+Jurnal harus menggambarkan proses pengerjaan dari awal hingga project selesai.
+
+Gunakan alur SDLC/Waterfall:
+
+1. Studi literatur
+2. Analisis kebutuhan
+3. Perumusan konsep game
+4. Penyusunan flowchart
+5. Penyusunan storyboard
+6. Perancangan UI/UX
+7. Pembuatan asset
+8. Implementasi gameplay
+9. Implementasi level
+10. Implementasi quiz
+11. Integrasi asset
+12. Testing
+13. Debugging
+14. Optimasi
+15. Finalisasi
+16. Build project
+
+Buat minimal 12–15 progres pengerjaan.
+
+Untuk setiap progres sertakan:
+
+- Tanggal
+- Aktivitas
+- Hasil yang dicapai
+- Kendala
+- Solusi
+
+Gunakan bahasa akademik formal.
+
+====================================================================
+
+TAHAP 4 - MEMBUAT LAPORAN INDIVIDU
+
+Buat folder:
+
+Progres Individu
+
+Buat 4 file DOCX:
+
+- Laporan_Individu_1.docx
+- Laporan_Individu_2.docx
+- Laporan_Individu_3.docx
+- Laporan_Individu_4.docx
+
+Gunakan format yang sama dengan template laporan individu.
+
+Masing-masing laporan berisi:
+
+- Nama
+- NIM
+- Judul Project
+- Nama Kelompok
+- Jobdesk
+- Tabel kontribusi
+
+Minimal 10–12 aktivitas kerja per anggota.
+
+Aktivitas antar anggota tidak boleh sama.
+
+====================================================================
+
+ANGGOTA 1
+
+Role:
+Project Manager dan Dokumentasi
+
+Jobdesk:
+
+- Studi literatur
+- Analisis kebutuhan
+- Penyusunan flowchart
+- Penyusunan storyboard
+- Penyusunan dokumentasi
+- Penyusunan jurnal
+- Penyusunan laporan
+- Koordinasi anggota
+- Monitoring progres
+- Final review
+
+====================================================================
+
+ANGGOTA 2
+
+Role:
+Programmer Unity
+
+Jobdesk:
+
+- Character Controller
+- Movement System
+- Jump System
+- Collision System
+- Obstacle Logic
+- Quiz Logic
+- Game Manager
+- Scene Manager
+- Pause System
+- Game Over System
+- Bug Fixing
+
+Gunakan nama script yang benar-benar ditemukan pada project.
+
+====================================================================
+
+ANGGOTA 3
+
+Role:
+UI/UX Designer dan Level Designer
+
+Jobdesk:
+
+- Main Menu
+- Level Selection
+- Quiz Interface
+- Pause Menu
+- Game Over Screen
+- Canvas Setup
+- Penataan Layout Level
+- Penempatan Obstacle
+- Balancing Gameplay
+- Navigasi Antar Scene
+
+Gunakan scene yang benar-benar ditemukan pada project.
+
+====================================================================
+
+ANGGOTA 4
+
+Role:
+Asset Designer dan Multimedia
+
+Jobdesk:
+
+- Karakter
+- Background
+- Obstacle
+- Icon
+- Button
+- Audio
+- Sound Effect
+- Visual Budaya Indonesia
+- Asset Pulau Jawa
+- Asset Pulau Sumatera
+- Asset Pulau Kalimantan
+- Asset Pulau Sulawesi
+- Asset Pulau Papua
+
+Gunakan asset yang benar-benar ditemukan pada project.
+
+====================================================================
+
+TAHAP 5 - KONSISTENSI DOKUMEN
+
+Pastikan:
+
+- Isi jurnal konsisten dengan project.
+- Isi laporan individu konsisten dengan jurnal.
+- Isi laporan individu konsisten dengan script yang ditemukan.
+- Isi laporan individu konsisten dengan scene yang ditemukan.
+- Isi laporan individu konsisten dengan asset yang ditemukan.
+
+Jika terdapat script seperti:
+PlayerController.cs,
+GameManager.cs,
+QuizManager.cs,
+LevelManager.cs,
+atau script lain,
+
+maka aktivitas programmer harus mengacu pada script tersebut.
+
+Jika terdapat scene tertentu, maka aktivitas UI/Level Designer harus mengacu pada scene tersebut.
+
+Jika terdapat asset tertentu, maka aktivitas Asset Designer harus mengacu pada asset tersebut.
+
+====================================================================
+
+OUTPUT AKHIR
+
+Hasilkan:
+
+1. Ringkasan audit project.
+2. Daftar referensi ilmiah yang digunakan.
+3. Jurnal_Proyek.docx.
+4. Laporan_Individu_1.docx.
+5. Laporan_Individu_2.docx.
+6. Laporan_Individu_3.docx.
+7. Laporan_Individu_4.docx.
+
+Seluruh dokumen harus siap dikumpulkan sebagai tugas UAS tanpa perlu revisi besar.
