@@ -18,6 +18,7 @@ public class playerMovement : MonoBehaviour
     void Start()
     {
         GameManager.EnsureInstance();
+        AudioManager.EnsureInstance();
         rb = GetComponent<Rigidbody2D>();
         NeonVisuals.AddPlayerTrail(gameObject);
         UpdateScoreText();
@@ -45,6 +46,7 @@ public class playerMovement : MonoBehaviour
         {
             rb.linearVelocity = Vector2.up * jumpForce;
             transform.rotation = Quaternion.Euler(0, 0, 25f);
+            AudioManager.Play(AudioManager.SFX.Jump);
         }
 
         if (rb.linearVelocity.y < -1f)
@@ -60,6 +62,7 @@ public class playerMovement : MonoBehaviour
             score++;
             UpdateScoreText();
             NeonVisuals.ScoreFlash();
+            AudioManager.Play(AudioManager.SFX.Score);
             collision.enabled = false;
         }
 
@@ -88,13 +91,22 @@ public class playerMovement : MonoBehaviour
 
         isDead = true;
         NeonVisuals.DeathShake();
+        AudioManager.Play(AudioManager.SFX.Death);
         GameManager.ShowGameOver(score);
 
         rb.linearVelocity = Vector2.zero;
         rb.angularVelocity = 0f;
         rb.gravityScale = Mathf.Max(rb.gravityScale, 3f);
 
+        // Tunda suara game over agar tidak overlap dengan death sound
+        Invoke(nameof(PlayGameOverSound), 0.38f);
+
         Debug.Log("GAME OVER");
+    }
+
+    void PlayGameOverSound()
+    {
+        AudioManager.Play(AudioManager.SFX.GameOver);
     }
 
     bool IsJumpPressed()

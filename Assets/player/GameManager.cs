@@ -119,6 +119,7 @@ public class GameManager : MonoBehaviour
 
     public void RestartGame()
     {
+        AudioManager.Play(AudioManager.SFX.Restart);
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
